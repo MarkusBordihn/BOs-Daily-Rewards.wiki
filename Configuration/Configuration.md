@@ -19,12 +19,20 @@ Most item configuration are using a list of items, you can use the following syn
 ...Items = ["minecraft:stone:64", "minecraft:iron_ingot:32", "minecraft:diamond:16"]
 ```
 
+### Item Names
+
+In general you should provide the full name of the item, for example `minecraft:stone` to avoid any conflicts with other mods.
+However you can also use short names like `stone` which will be converted to `minecraft:stone`.
+Note: If you want to define the number of items, you have to use the full name of the item, for example `minecraft:stone:64`.
+
+The log file will show an error message if the item name could not be resolved or the item is not valid.
+
 ### Special Items
 
 The mod is providing some special items which could be used in the configuration and for the reward screen.
 
-- `daily_rewards:skip_day`: This item will skip the current day and will not give any reward to the player. It will be disabled as '...' in the reward screen. This is useful if you want to skip specific days or only providing additional rewards every x days.
-- `daily_rewards:lock_day`: This item will skip the current day and will not give any reward to the player. It will be disabled as lock in the reward screen. This is useful if you want to have a bigger reward only after a specific number of days.
+- `daily_rewards:skip_day` or `skip_day`: This item will skip the current day and will not give any reward to the player. It will be disabled as '...' in the reward screen. This is useful if you want to skip specific days or only providing additional rewards every x days.
+- `daily_rewards:lock_day` or `lock_day`: This item will skip the current day and will not give any reward to the player. It will be disabled as lock in the reward screen. This is useful if you want to have a bigger reward only after a specific number of days.
 
 These items are used liked regular items, but the player will not be able to take them.
 
@@ -40,6 +48,8 @@ Additional Reward Item Example:
 additionalRewards...Items = ["daily_rewards:lock_day", "daily_rewards:lock_day", "daily_rewards:lock_day", "minecraft:diamond:16"]
 ```
 
+Note: Make sure to disable the shuffle option if you want to use the special items in a specific order.
+
 ## Configuration File 📄
 
 The configuration file is located in the `config` folder of your Minecraft installation and is named `daily_rewards-common.toml`.
@@ -52,7 +62,7 @@ In the general section you can adjust the general behavior of the mod.
 
 - `rewardTimePerDay`: The time in minutes a player has to be online on the server to get a reward.
 - `showRewardMenuOnPlayerJoin`: If the reward menu should be shown automatically to the player on join. The screen will only be shown if the player has a reward to collect.
-- `rewardScreenType`: The type of the reward screen. The default value is `default` which is the default Minecraft screen. The other option is `legacy` which is the old reward screen from the mod. Please keep in mind that the legacy screen is not supporting all features of the mod like the additional rewards.
+- `rewardScreenType`: The type of the reward screen. The default value is `default` which is the default Minecraft screen. The other option is `overview` which is the old reward screen from the mod. Please keep in mind that the legacy screen is not supporting all features of the mod like the additional rewards.
 
 ### Fill Items 📄
 

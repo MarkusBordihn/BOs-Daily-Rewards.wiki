@@ -32,11 +32,27 @@ It's ideal for testing and debugging your reward configuration and the desired b
 
 - `/DailyRewards reward remove <Player>`: Removes a rewarded day for the given player. This is useful if you want to test your reward configuration for the current month.
 
+### Special Reward Command
+
+The special reward command is used to manage the special reward data for a specific player like adding or removing a special rewarded day.
+It is also possible to clear the special reward data for a specific player or to list the special reward data for a specific player.
+It's ideal for testing and debugging your special reward configuration and the desired behavior.
+
+- `/DailyRewards special_reward clear <Player>`: Clears the special reward data for the given player. This is useful if you want to reset the reward data for a specific player for testing.
+
+- `/DailyRewards special_reward list <Player>`: List the special reward data for the given player. This is useful if you want to check the reward data for a specific player.
+
+- `/DailyRewards special_reward add <Player>`: Adds a special rewarded day for the given player. This is useful if you want to test your reward configuration for the current month.
+
+- `/DailyRewards special_reward remove <Player>`: Removes a special rewarded day for the given player. This is useful if you want to test your reward configuration for the current month.
+
 ## Command Blocks and Mod Commands
 
 The mod is providing the following commands for command blocks and other mods:
 
 - `/DailyRewards reward today <Player>`: Reward the given player for the current day, if the player was not rewarded before. This is useful if you want to reward players for specific actions or events manually instead of using the automatic reward system.
+
+- `/DailyRewards special_reward today <Player>`: Reward the given player the special reward for the current day, if the player was not rewarded before. This is useful if you want to reward players with the special reward for specific actions or events manually instead of using the automatic reward system.
 
 - `/DailyRewards claim`: If executed as player by a command block or mod, the command will show the reward screen to the player. This is useful if you want to show the reward screen to the player after a specific action or event.
 

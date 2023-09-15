@@ -60,9 +60,11 @@ Please make sure to use the same configuration file for the client and server, o
 
 In the general section you can adjust the general behavior of the mod.
 
+- `automaticRewardPlayers`: If the mod should automatically reward players after the rewardTimePerDay is reached. If this option is disabled, rewards will be only granted over the corresponding command.
+- `automaticRewardSpecialPlayers`: If the mod should automatically reward special players after the rewardTimePerDay is reached. If this option is disabled, special rewards will be only granted over the corresponding command.
 - `rewardTimePerDay`: The time in minutes a player has to be online on the server to get a reward.
 - `showRewardMenuOnPlayerJoin`: If the reward menu should be shown automatically to the player on join. The screen will only be shown if the player has a reward to collect.
-- `rewardScreenType`: The type of the reward screen. The default value is `default` which is the default Minecraft screen. The other option is `overview` which is the old reward screen from the mod. Please keep in mind that the legacy screen is not supporting all features of the mod like the additional rewards.
+- `rewardScreenType`: The type of the reward screen. The default value is `default` which is the default overview reward screen. Please keep in mind that the default screen is not supporting all features of the mod. The `compact` screen supports all features of the mod and is recommended if you want to use all features of the mod.
 
 ### Fill Items 📄
 

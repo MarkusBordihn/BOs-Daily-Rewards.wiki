@@ -100,6 +100,10 @@ If you want to reset the rewards for the current month, the easiest way is to de
 - `data/daily_rewards_user.dat`
 - `data/daily_rewards.dat`
 
+You can also use the `/DailyRewards config reset` command to reset the configuration and the reward data for the current month.
+Or you can use the `/DailyRewards config clear` command to clear the configuration and all reward data.
+
 Alternatively, if you prefer a more direct approach, you can use an NBT editor to manually edit the reward files for a specific day.
 
-However, keep in mind that after making any changes, it's essential to restart the server. This restart will trigger the re-calculation of the current daily rewards according to your modified configuration.
+However, keep in mind that after making any changes manually (deleting data files, using an NBT editor), it's essential to restart the server.
+This restart will trigger the re-calculation of the current daily rewards according to your modified configuration.

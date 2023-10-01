@@ -25,4 +25,37 @@ Thank you for choosing **Daily Rewards** to enhance your Minecraft adventures!
 Enjoy the steady progression, engage with the daily rewards, and make the most out of your Minecraft experience.
 Happy mining!
 
+## Different Reward Screen Types
+
+The mod features two different reward screen types: `compact` and `overview`.
+The `compact` screen is the default screen type and is designed to be minimalistic and unobtrusive.
+The `overview` screen, on the other hand, is designed to provide players with a quick overview of their upcoming rewards.
+
+Note: Both screen types can be customized see [Configuration](Configuration.md) for more information.
+
+### Compact (with default and special rewards)
+
+The compact UI is the default UI for the mod. It is designed to be minimalistic and unobtrusive, allowing players to collect their rewards and special rewards without any distractions.
+
+![Compact UI](images/compact_default_and_special_screen.png)
+
+### Compact (with default rewards only)
+
+In the case no special rewards are available, the compact UI will only display the default rewards.
+
+![Compact UI](images/compact_default_screen.png)
+
+### Overview (with default rewards)
+
+The overview UI is designed to provide players with a quick overview of their upcoming rewards.
+It is a great way to keep track of your progress and plan your next reward.
+
+![Overview UI](images/default_overview_screen.png)
+
+### Overview (with special rewards)
+
+The overview special UI will also display special rewards if they are available.
+
+![Overview UI](images/special_overview_screen.png)
+
 [logo]: logo_header.png

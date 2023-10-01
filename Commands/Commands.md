@@ -18,6 +18,19 @@ The preview command is used to preview the configured rewards for each month bas
 
 - `/DailyRewards preview <Month>`: Preview the rewards for the given month based on the current configuration. Please keep in mind that the preview could be different from the actually result if you haven't define a reward for each single day or if you are using the shuffle option.
 
+### Config Command
+
+The config command is used to manage the configuration of the daily rewards.
+It's allow you to reload, reset or clear the configuration and related reward data.
+Because it's destructive it's only available for server admins.
+We still recommend to make a backup of your world before using this command!
+
+- `/DailyRewards config reload`: Reloads the configuration from the configuration file and resets the cache. It will not remove any reward data or regenerate the rewards for the current month.
+
+- `/DailyRewards config reset`: Resets the configuration and will remove the reward data for the current month. It will regenerate the rewards for the current month based on the new configuration. This is useful if you want to change the configuration and want to regenerate the rewards for the current month without using and NTB editor.
+
+- `/DailyRewards config clear`: Clears the configuration and will remove all reward data. It will also regenerate the rewards for the current month based on the new configuration. This is useful to start from scratch and recognize all players as new players.
+
 ### Reward Command
 
 The reward command is used to manage the reward data for a specific player like adding or removing a rewarded day.

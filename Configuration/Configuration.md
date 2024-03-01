@@ -86,6 +86,16 @@ In the general section you can adjust the general behavior of the mod.
   rewardTimePerDay is reached. If this option is disabled, special rewards will be only granted over
   the corresponding command.
 - `rewardTimePerDay`: The time in minutes a player has to be online on the server to get a reward.
+- `showUnclaimedRewardsOnPlayerJoin`: Displays a message about unclaimed rewards when a player joins
+  the server, if there are any.
+- `showUnclaimedRewardsSpecialOnPlayerJoin`: Displays a message about unclaimed special rewards when
+  a player joins the server, if there are any.
+- `showReceivedRewardMessage`: Determines if the mod should inform the player when a regular reward
+  is granted.
+- `showReceivedSpecialRewardMessage`: Determines if the mod should inform the player when a special
+  reward is granted.
+- `showRewardClaimCommandMessage`: Determines if the mod should provide a message with the command
+  to claim rewards.
 - `showRewardMenuOnPlayerJoin`: If the reward menu should be shown automatically to the player on
   join. The screen will only be shown if the player has a reward to collect.
 - `rewardScreenType`: The type of the reward screen. The default value is `default` which is the

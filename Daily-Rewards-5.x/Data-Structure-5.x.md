@@ -1,4 +1,7 @@
-# Data Structure
+# Data Structure (5.x)
+
+> This page is about Daily Rewards 5.x (Minecraft 1.16.5 to 1.20.6). For Daily Rewards 6.0 see
+> the [Home](Home) page.
 
 This section covers the internal data structure used inside the corresponding .dat files.
 It is not recommended to edit the files directly, but it can be useful for debugging and testing.

@@ -1,82 +1,70 @@
 # Daily Rewards
 
-![Daily Rewards Logo][logo]
+![Daily Rewards][logo]
 
-Welcome to the official documentation for the **Daily Rewards** Minecraft mod! Whether you're a
-player or a server administrator, this mod is designed to enhance your Minecraft experience by
-providing a simple and lightweight daily reward system. With both server and client compatibility,
-easy customization, and additional UI elements, Daily Rewards is the perfect addition setup.
+Daily Rewards gives players a reward for every day they play. A player earns the reward of the day
+by staying online for a few minutes and claims it with one click in the reward screen. It works on
+servers and in single player worlds, without any setup.
 
-## Overview
+This wiki is about Daily Rewards 6.0. Older versions are described in
+[Daily Rewards 5.x](#daily-rewards-5x).
 
-**Daily Rewards** is a Forge mod that introduces a user-friendly daily reward system into the world
-of Minecraft. The mod aims to enhance gameplay by offering daily rewards to players, encouraging
-them to log in regularly and engage with the game.
-Unlike instant rewards, the mod utilizes a time-based approach, granting rewards after a certain
-amount of time played, adding an extra layer of engagement.
+## What is included
 
-## Features
+On the first start the `modern` preset installs five reward tracks:
 
-- **Server and Client Compatibility**: Daily Rewards seamlessly integrates into both server and
-  client environments, ensuring that players can enjoy the benefits of this mod regardless of their
-  playstyle.
+| Track | Type | Rewards |
+| --- | --- | --- |
+| Welcome Package | `once` | 7 starter rewards for new players, one per played day |
+| Monthly Rewards | `monthly` | one reward per played day, new random rewards every month |
+| Login Streak | `streak` | 7 days in a row, starts again after a missed day, bonus after 30 and 100 days |
+| Advent Calendar | `event` | December 1 to 24, St. Nicholas on day 6, Elytra on Christmas Eve |
+| Christmas | `event` | December 25 and 26 |
 
-- **Easy Customization**: The mod features a configuration file that allows server administrators to
-  easily customize various aspects of the daily rewards system. From the types of rewards to the
-  time intervals, this mod gives you control over how the system operates.
+Each track is one JSON file in `config/daily_rewards/tracks/`. You can change the rewards in game
+with the track editor or in the file, remove tracks you don't want and add your own.
 
-- **User Interface (UI)**: To make the reward collection process more interactive, the mod
-  introduces an intuitive user interface. This UI not only allows players to collect their daily
-  rewards effortlessly but also provides insight into upcoming rewards, adding an element of
-  anticipation to the gameplay.
+![Monthly rewards](images/calendar_screen.png)
 
-- **Time-Based Rewards**: Unlike immediate reward systems, Daily Rewards encourages consistent play
-  by granting rewards after a set amount of time spent online. This approach promotes regular
-  engagement with the game and offers a steady progression for players.
+## Pages
 
-- **Mod Compatibility**: Daily Rewards goes beyond the vanilla Minecraft experience by extending its
-  support to various mod items and loot bags. This means that players can expect a diverse range of
-  rewards that cater to their specific gameplay style.
+- [Getting Started](Getting-Started): installation, first start, what players see
+- [Reward Tracks](Reward-Tracks): track types, missed days, online time
+- [Rewards and Rarities](Rewards-and-Rarities): items, NBT, commands, loot tables, random rewards
+- [Example Tracks](Example-Tracks): track files to copy and adjust
+- [Advent Calendar](Advent-Calendar): the December tracks and your own events
+- [Commands](Commands)
+- [Configuration](Configuration): `daily_rewards.cfg` and `client.cfg`
+- [Testing Your Setup](Testing-Your-Setup): try tracks without waiting for the next day
+- [Data Packs and Modpacks](Data-Packs-and-Modpacks)
+- [Updating from 5.x](Updating-from-5.x)
 
-Thank you for choosing **Daily Rewards** to enhance your Minecraft adventures!
-Enjoy the steady progression, engage with the daily rewards, and make the most out of your Minecraft
-experience.
-Happy mining!
+All track options are listed on [Reward Tracks](Reward-Tracks#track-options).
 
-## Different Reward Screen Types
+## Screens
 
-The mod features two different reward screen types: `compact` and `overview`.
-The `compact` screen is the default screen type and is designed to be minimalistic and unobtrusive.
-The `overview` screen, on the other hand, is designed to provide players with a quick overview of
-their upcoming rewards.
+Every track has a screen style. Players can switch the style if the server allows it.
 
-Note: Both screen types can be customized see [Configuration](Configuration.md) for more
-information.
+| Calendar | Streak |
+| --- | --- |
+| ![Calendar](images/calendar_screen.png) | ![Streak](images/streak_screen.png) |
 
-### Compact (with default and special rewards)
+| Advent calendar | Banner |
+| --- | --- |
+| ![Advent calendar](images/advent_screen.png) | ![Banner](images/banner_screen.png) |
 
-The compact UI is the default UI for the mod. It is designed to be minimalistic and unobtrusive,
-allowing players to collect their rewards and special rewards without any distractions.
+| Classic (5.x look) | Track editor |
+| --- | --- |
+| ![Classic](images/classic_screen.png) | ![Track editor](images/track_editor.png) |
 
-![Compact UI](images/compact_default_and_special_screen.png)
+## Daily Rewards 5.x
 
-### Compact (with default rewards only)
+Daily Rewards 5.x is the version for Minecraft 1.16.5 to 1.20.6 (Forge). Its configuration works
+differently:
 
-In the case no special rewards are available, the compact UI will only display the default rewards.
-
-![Compact UI](images/compact_default_screen.png)
-
-### Overview (with default rewards)
-
-The overview UI is designed to provide players with a quick overview of their upcoming rewards.
-It is a great way to keep track of your progress and plan your next reward.
-
-![Overview UI](images/default_overview_screen.png)
-
-### Overview (with special rewards)
-
-The overview special UI will also display special rewards if they are available.
-
-![Overview UI](images/special_overview_screen.png)
+- [Commands (5.x)](Commands-5.x)
+- [Configuration (5.x)](Configuration-5.x)
+- [Customization (5.x)](Customization-5.x)
+- [Data Structure (5.x)](Data-Structure-5.x)
 
 [logo]: logo_header.png

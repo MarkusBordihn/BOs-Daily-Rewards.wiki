@@ -1,4 +1,7 @@
-# Commands
+# Commands (5.x)
+
+> This page is about Daily Rewards 5.x (Minecraft 1.16.5 to 1.20.6). For Daily Rewards 6.0 see
+> the [Home](Home) page.
 
 Commands are used to perform specific actions in the game. They can be used by players, admin,
 commands blocks or other mods on the server.

@@ -1,4 +1,7 @@
-# Configuration 🛠️
+# Configuration (5.x)
+
+> This page is about Daily Rewards 5.x (Minecraft 1.16.5 to 1.20.6). For Daily Rewards 6.0 see
+> the [Home](Home) page.
 
 There are different ways to adjust the behavior of the mod to your needs, use-case and preferences.
 After you have changed the configuration in most cases you need to restart the game to apply the
@@ -67,7 +70,7 @@ additionalRewardsItems = ["daily_rewards:lock_day", "daily_rewards:lock_day", "d
 Note: Make sure to disable the shuffle option if you want to use the special items in a specific
 order.
 
-## Configuration File 📄
+## Configuration File
 
 The configuration file is located in the `config` folder of your Minecraft installation and is
 named `daily_rewards-common.toml`.
@@ -75,7 +78,7 @@ named `daily_rewards-common.toml`.
 Please make sure to use the same configuration file for the client and server, otherwise you will
 get an error message or the configuration will not work as expected.
 
-### General Config 📄
+### General Config
 
 In the general section you can adjust the general behavior of the mod.
 
@@ -103,7 +106,7 @@ In the general section you can adjust the general behavior of the mod.
   features of the mod. The `compact` screen supports all features of the mod and is recommended if
   you want to use all features of the mod.
 
-### Fill Items 📄
+### Fill Items
 
 The fill items are used to fill the reward list to the number of days in a month.
 If enough valid rewards for the month are defined, the fill items will not be used.
@@ -122,7 +125,7 @@ If enough valid rewards for the month are defined, the fill items will not be us
 - `lootBagFillItemsChance`: The chance that a loot bag fill item will be used instead of a normal
   fill item. For example, if you use "7" as value every 7th fill item could be a loot bag fill item.
 
-### Rewards Items 📄
+### Rewards Items
 
 The rewards items are used to define the rewards for each day of the month.
 The rewards will be distributed over the month based on the configuration.
@@ -132,7 +135,7 @@ The rewards will be distributed over the month based on the configuration.
 - `shuffleRewardsAdditionalItems`: If the additional rewards items should be shuffled for each month
   or used in the same order as defined.
 
-#### Rewards Items per Month 📄
+#### Rewards Items per Month
 
 The rewards items per month are used to define the rewards for each day of the month.
 

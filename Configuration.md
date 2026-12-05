@@ -3,8 +3,10 @@
 `config/daily_rewards/daily_rewards.cfg` holds the general settings. The rewards themselves are in
 the track files, see [Reward Tracks](Reward-Tracks). Apply changes with `/dailyrewards reload`.
 
-The mod never rewrites values you set. An invalid value (e.g. `resetHour=six`) is reported in the
-chat and the log, and the default is used until you fix it.
+The mod never rewrites values you set. A missing or invalid value uses the default, also after
+`/dailyrewards reload`. Invalid values are reported in the chat and the log, e.g. `resetHour=six`,
+`resetHour=25`, `rewardTimePerDay=-5`, an unknown `preset` or `forceScreen`, or an empty `true`/`false`
+option.
 
 ## daily_rewards.cfg
 
@@ -14,14 +16,14 @@ chat and the log, and the default is used until you fix it.
 | --- | --- | --- |
 | `rewardTimePerDay` | `30` | minutes online per day for the daily reward, `0` = right on join. Tracks can override it with `online_minutes` |
 | `timeZone` | `server` | time zone of the reward day, e.g. `Europe/Berlin` or `America/New_York` |
-| `resetHour` | `0` | hour (0-23) when a new reward day starts |
+| `resetHour` | `0` | hour (0-23) in `timeZone` when a new reward day starts, also on days with a daylight saving change |
 | `preset` | `modern` | preset installed when the `tracks` folder does not exist yet: `classic`, `modern` or `server` |
 
 ### Screens and messages
 
 | Option | Default | Effect |
 | --- | --- | --- |
-| `forceScreen` | empty | one screen style for all tracks: `classic`, `calendar`, `streak`, `advent` or `banner` |
+| `forceScreen` | empty | one screen style for all tracks: `classic`, `calendar`, `streak`, `advent` or `banner`. `advent` hides future rewards of all tracks |
 | `allowPlayerScreenSwitch` | `false` | players can choose their own screen style |
 | `classicView` | `compact` | first view of the classic screen: `compact`, `overview` or `special_overview` |
 | `allowPlayerCommand` | `true` | players can use `/dailyrewards` themselves |
@@ -37,7 +39,7 @@ chat and the log, and the default is used until you fix it.
 | Option | Default | Effect |
 | --- | --- | --- |
 | `trackSource` | `world` | `world`: track files are copied into the world once and can be edited in game. `config`: the files always win, in game editing is off |
-| `keepUnclaimedRewards` | `true` | unclaimed rewards stay after the month, week or event ended. `false` = like 5.x |
+| `keepUnclaimedRewards` | `true` | unclaimed rewards stay after the month, week or event ended. `false` = like 5.x: they are removed on the next join. Rewards of streak and once tracks and milestones never expire |
 | `fullInventory` | `keep` | items that don't fit into the inventory: `keep` (stay claimable) or `drop` |
 
 ## Typical setups

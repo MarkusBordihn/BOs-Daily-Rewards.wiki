@@ -30,6 +30,29 @@ Starts again after a missed day. Long streaks get a bonus.
 }
 ```
 
+## Long streak with milestones
+
+A 7 day round for loyal players, with bonuses after 7, 14, 30, 60 and 100 days in a row. With
+`keep` a missed day costs no daily reward, the next played day continues the round. The milestones
+count days in a row, so after a missed day they count from 1 again.
+
+```json
+{
+  "title": "Loyalty Streak",
+  "icon": "minecraft:emerald",
+  "type": "streak",
+  "missed_days": "keep",
+  "days": ["bread*8", "iron_ingot*4", "coal*16", "gold_ingot*4", "emerald*3", "golden_carrot*8", "diamond"],
+  "milestones": {
+    "7": ["diamond*2"],
+    "14": [{"item": "golden_apple", "count": 2, "rarity": "uncommon"}],
+    "30": [{"item": "enchanted_golden_apple", "rarity": "rare"}],
+    "60": [{"item": "netherite_scrap", "count": 2, "rarity": "epic"}],
+    "100": [{"item": "netherite_ingot", "rarity": "legendary"}]
+  }
+}
+```
+
 ## Monthly rewards with random fill
 
 Every played day of the month gives a reward. The first days are fixed, the rest is filled at
@@ -69,6 +92,22 @@ Starts again every Monday. Good for small rewards that players can collect every
     "emerald*5",
     {"item": "diamond", "count": 2, "rarity": "rare"}
   ]
+}
+```
+
+## Reward after one hour of playtime
+
+The reward of the day is ready after 60 minutes online on that day. `/dailyrewards` shows the
+minutes left. For all tracks at once, set `rewardTimePerDay` in `daily_rewards.cfg` instead.
+
+```json
+{
+  "title": "Playtime Reward",
+  "icon": "minecraft:clock",
+  "type": "monthly",
+  "online_minutes": 60,
+  "fill": {"mode": "repeat"},
+  "days": ["iron_ingot*8", "gold_ingot*4", {"item": "diamond", "rarity": "rare"}]
 }
 ```
 
@@ -137,6 +176,61 @@ example only uses vanilla commands.
   ]
 }
 ```
+
+## Server money, crate keys and ranks
+
+Money every day, a crate key on day 7 and a rank after 30 days in a row. `%player%` is replaced by
+the player's name. The commands below are examples, use the ones of your economy, crate and
+permission mod. Commands run when the player claims the reward, `"auto_claim": true` runs them
+right away.
+
+```json
+{
+  "title": "Server Rewards",
+  "icon": "minecraft:gold_ingot",
+  "type": "streak",
+  "missed_days": "keep",
+  "days": [
+    {"command": "eco give %player% 100", "icon": "gold_nugget", "name": "100 Coins"},
+    {"command": "eco give %player% 150", "icon": "gold_nugget", "name": "150 Coins"},
+    {"command": "eco give %player% 200", "icon": "gold_nugget", "name": "200 Coins"},
+    {"command": "eco give %player% 250", "icon": "gold_ingot", "name": "250 Coins"},
+    {"command": "eco give %player% 300", "icon": "gold_ingot", "name": "300 Coins"},
+    {"command": "eco give %player% 400", "icon": "gold_ingot", "name": "400 Coins"},
+    {"command": "crate key give %player% vote 1", "icon": "tripwire_hook", "name": "Vote Crate Key", "rarity": "rare"}
+  ],
+  "milestones": {
+    "30": [{"command": "lp user %player% parent add vip", "icon": "nether_star", "name": "VIP Rank", "rarity": "epic"}],
+    "100": [{"command": "dailyrewards access supporter add %player%", "icon": "beacon", "name": "Supporter Rewards", "rarity": "legendary"}]
+  }
+}
+```
+
+The 100 day milestone adds the player to the `supporter` track from
+[Rewards for supporters](#rewards-for-supporters).
+
+## Modpack items
+
+Items of other mods work like vanilla items, with the full item id. NBT works as well, the
+easiest way to copy an item with all its data is the track editor.
+
+```json
+{
+  "title": "Modpack Rewards",
+  "icon": "minecraft:chest",
+  "type": "monthly",
+  "fill": {"mode": "repeat"},
+  "days": [
+    "create:andesite_alloy*16",
+    "mekanism:ingot_osmium*8",
+    "ae2:certus_quartz_crystal*16",
+    "create:brass_ingot*8",
+    {"item": "twilightforest:fiery_sword", "nbt": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:2s}]}", "rarity": "epic"}
+  ]
+}
+```
+
+If a mod is removed later, its rewards stay claimable until the item exists again.
 
 ## A one-day event
 

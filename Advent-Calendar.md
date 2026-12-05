@@ -26,7 +26,7 @@ waits behind them. The reward itself stays hidden until the day.
 
 Event tracks use `"missed_days": "calendar"`: every door belongs to its date. A player who first
 joins on December 10 gets the door of December 10, the doors before it are shown as missed, like
-in a real advent calendar.
+in a real advent calendar. Missed doors show "Hidden reward", their content stays secret.
 
 A player needs to be online for 5 minutes on a day (`online_minutes` in the track) to open its
 door. After December 24 the advent calendar disappears and the Christmas track takes over.
@@ -54,7 +54,8 @@ If you don't want the December tracks: `/dailyrewards disable advent` and
 ## Your own events
 
 Any date range works. `start` and `end` take `MM-dd` for an event every year or `yyyy-MM-dd` for
-an event that runs only once. The number of `days` should match the length of the event.
+an event that runs only once. The number of `days` should match the length of the event. Without
+`screen`, an event uses the advent screen and keeps future rewards secret.
 
 A Halloween week every year:
 

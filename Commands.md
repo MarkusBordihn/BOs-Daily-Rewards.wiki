@@ -23,7 +23,7 @@ With `allowPlayerCommand=false` these need level 2, see
 | `/dailyrewards editor [track]` | 3 | open the track editor (needs the mod on the client) |
 | `/dailyrewards set <track> <day> hand [month]` | 3 | set a day to the item in your hand |
 | `/dailyrewards set <track> <day> clear [month]` | 3 | remove the rewards of a day |
-| `/dailyrewards import [track]` | 3 | replace the world copy with the file |
+| `/dailyrewards import [track]` | 3 | replace the world copy with the file. A file with errors is not imported, the command names the problem |
 | `/dailyrewards export [track]` | 3 | write the world copy to `tracks/<id>.json` |
 | `/dailyrewards enable <track>`, `disable <track>` | 3 | switch a track on or off |
 | `/dailyrewards remove <track>` | 3 | delete a world track whose file is gone |

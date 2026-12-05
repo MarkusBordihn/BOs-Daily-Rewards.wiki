@@ -10,6 +10,8 @@ start. Make a backup of the `config` folder and the world before you update anyw
 - Progress and unclaimed rewards of the current month are imported from
   `daily_rewards_user.dat` and `daily_rewards_user_special.dat`.
 - `rewardScreenType` becomes `classicView` in `daily_rewards.cfg`.
+- Switches in `common.json` may be `true`/`false`, `yes`/`no`, `on`/`off` or `1`/`0`. Other values
+  are reported in the log and the default is used.
 
 The reward order of the current month is generated again and can differ from 5.x. Rewards that
 were already earned are not affected.

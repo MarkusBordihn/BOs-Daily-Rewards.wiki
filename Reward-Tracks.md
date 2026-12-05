@@ -31,6 +31,10 @@ them.
 The `login_streak` preset uses `reset`. With `keep` a player who plays 10 days in a month gets the
 rewards of day 1 to 10, no matter on which dates.
 
+Days on which a track was disabled (also for part of the day) are not missed days: a `reset` track
+continues where it stopped and the streak keeps counting. These days give no reward, also not
+later on `calendar` tracks.
+
 ## Online time
 
 A reward day counts after the player was online for `rewardTimePerDay` minutes (30 by default) on
@@ -39,14 +43,16 @@ is ready right after joining.
 
 ## Track options
 
-Only `days` (or `months`) is needed, everything else has a default.
+Only `days` (or `months`) is needed, everything else has a default. Switches take `true`/`false`,
+`yes`/`no`, `on`/`off` or `1`/`0`, numbers can also be written as text (`"10"`). Any other value is
+reported with the file, the option and the value, and the file is not used until it is fixed.
 
 | Option | Default | Effect |
 | --- | --- | --- |
 | `type` | `monthly` | `monthly`, `weekly`, `streak`, `event` or `once` |
 | `title` | file name | name of the tab, can be a translation key |
 | `icon` | by type | item on the tab |
-| `screen` | by type | `calendar` (monthly), `streak` (streak), `banner` (weekly, once), `advent` (event) or `classic` (the 5.x screens) |
+| `screen` | by type | `calendar` (monthly), `streak` (streak), `banner` (weekly, once), `advent` (event, hides future rewards) or `classic` (the 5.x screens) |
 | `banner` | track id | header image from a resource pack, see [Data Packs and Modpacks](Data-Packs-and-Modpacks#banners-and-textures) |
 | `order` | `0` | position of the tab, lower first |
 | `days` | - | rewards of day 1, 2, 3, ... |
@@ -58,7 +64,7 @@ Only `days` (or `months`) is needed, everything else has a default.
 | `milestones` | - | streak bonus, e.g. `{"30": ["enchanted_golden_apple"]}`, not for `once` tracks |
 | `start`, `end` | - | event tracks: `MM-dd` (every year) or `yyyy-MM-dd` (once) |
 | `hide_completed` | `true` | once tracks: hide the tab after the last reward was claimed |
-| `preview` | `true` | `false` hides future rewards behind a gift |
+| `preview` | `true` | `false` hides future rewards behind a gift, they are not even sent to the players' game |
 | `shuffle` | `false` | shuffle the rewards of a month, week or event (stable per world) |
 | `players` | all | only these player names or UUIDs, in game with `/dailyrewards access` |
 | `permission_level` | `0` | minimum operator level, e.g. `2` |

@@ -116,6 +116,8 @@ minutes left. For all tracks at once, set `rewardTimePerDay` in `daily_rewards.c
 Seven rewards for new players, one per played day. Players who joined before the track was added
 get it as well. The tab disappears after the last reward was claimed.
 
+Minecraft 1.20.1:
+
 ```json
 {
   "title": "Welcome Package",
@@ -131,6 +133,27 @@ get it as well. The tab disappears after the last reward was claimed.
     {"item": "iron_sword", "rarity": "uncommon"},
     {"item": "diamond", "count": 2, "rarity": "uncommon"},
     {"item": "enchanted_book", "rarity": "rare", "nbt": "{StoredEnchantments:[{id:\"fortune\",lvl:2s}]}"}
+  ]
+}
+```
+
+Minecraft 1.21.1 and newer:
+
+```json
+{
+  "title": "Welcome Package",
+  "icon": "minecraft:barrel",
+  "type": "once",
+  "order": -1,
+  "online_minutes": 0,
+  "days": [
+    {"item": "wooden_pickaxe[minecraft:enchantments={levels:{\"minecraft:efficiency\":1}}]", "name": "Starter Pickaxe"},
+    "bread*16",
+    "iron_ingot*8",
+    "red_bed",
+    {"item": "iron_sword", "rarity": "uncommon"},
+    {"item": "diamond", "count": 2, "rarity": "uncommon"},
+    {"item": "enchanted_book[minecraft:stored_enchantments={levels:{\"minecraft:fortune\":2}}]", "rarity": "rare"}
   ]
 }
 ```
@@ -211,8 +234,10 @@ The 100 day milestone adds the player to the `supporter` track from
 
 ## Modpack items
 
-Items of other mods work like vanilla items, with the full item id. NBT works as well, the
-easiest way to copy an item with all its data is the track editor.
+Items of other mods work like vanilla items, with the full item id. NBT and components work as
+well, the easiest way to copy an item with all its data is the track editor.
+
+Minecraft 1.20.1:
 
 ```json
 {
@@ -226,6 +251,24 @@ easiest way to copy an item with all its data is the track editor.
     "ae2:certus_quartz_crystal*16",
     "create:brass_ingot*8",
     {"item": "twilightforest:fiery_sword", "nbt": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:2s}]}", "rarity": "epic"}
+  ]
+}
+```
+
+Minecraft 1.21.1 and newer:
+
+```json
+{
+  "title": "Modpack Rewards",
+  "icon": "minecraft:chest",
+  "type": "monthly",
+  "fill": {"mode": "repeat"},
+  "days": [
+    "create:andesite_alloy*16",
+    "mekanism:ingot_osmium*8",
+    "ae2:certus_quartz_crystal*16",
+    "create:brass_ingot*8",
+    {"item": "twilightforest:fiery_sword[minecraft:enchantments={levels:{\"minecraft:fire_aspect\":2}}]", "rarity": "epic"}
   ]
 }
 ```

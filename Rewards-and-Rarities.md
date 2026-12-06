@@ -7,7 +7,8 @@ Every entry in `days`, `months`, `milestones` and `fill` is a reward in one of t
 | Reward | Example |
 | --- | --- |
 | Item | `"minecraft:diamond"`, `"diamond*3"` |
-| Item with NBT | `{"item": "diamond_sword", "nbt": "{Damage:10}"}` |
+| Item with NBT (1.20.1) | `{"item": "diamond_sword", "nbt": "{Damage:10}"}` |
+| Item with components (1.21.1+) | `{"item": "diamond_sword[minecraft:damage=10]"}` |
 | Item with name and rarity | `{"item": "diamond", "count": 3, "name": "Shiny", "rarity": "rare"}` |
 | Command | `{"command": "give %player% emerald 5", "icon": "emerald", "name": "5 Emeralds"}` |
 | Several commands | `{"commands": ["...", "..."], "icon": "gold_ingot", "name": "Mining Kit"}` |
@@ -22,7 +23,9 @@ the item the player receives.
 The easiest way to get an item with exactly the right NBT is the track editor: hold the item in
 your inventory, run `/dailyrewards editor`, pick the day and click the item.
 
-### Item NBT examples (Minecraft 1.20.1)
+### Item examples
+
+Minecraft 1.20.1:
 
 ```json
 [
@@ -34,7 +37,19 @@ your inventory, run `/dailyrewards editor`, pick the day and click the item.
 ]
 ```
 
-Quotes inside the NBT text need a backslash, as in the examples.
+Minecraft 1.21.1 and newer:
+
+```json
+[
+  {"item": "potion[minecraft:potion_contents={potion:\"minecraft:strong_healing\"}]"},
+  {"item": "crossbow[minecraft:enchantments={levels:{\"minecraft:quick_charge\":3,\"minecraft:multishot\":1}}]"},
+  {"item": "enchanted_book[minecraft:stored_enchantments={levels:{\"minecraft:mending\":1}}]"},
+  {"item": "leather_boots[minecraft:dyed_color={rgb:11546150}]"},
+  {"item": "red_bed[minecraft:lore=['{\"text\":\"Sleep tight!\",\"color\":\"gray\"}']]"}
+]
+```
+
+Quotes inside the NBT or component text need a backslash, as in the examples.
 
 ### Commands
 

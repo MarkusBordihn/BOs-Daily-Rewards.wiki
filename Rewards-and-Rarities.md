@@ -37,7 +37,7 @@ Minecraft 1.20.1:
 ]
 ```
 
-Minecraft 1.21.1 and newer:
+Minecraft 1.21.1:
 
 ```json
 [
@@ -46,6 +46,18 @@ Minecraft 1.21.1 and newer:
   {"item": "enchanted_book[minecraft:stored_enchantments={levels:{\"minecraft:mending\":1}}]"},
   {"item": "leather_boots[minecraft:dyed_color={rgb:11546150}]"},
   {"item": "red_bed[minecraft:lore=['{\"text\":\"Sleep tight!\",\"color\":\"gray\"}']]"}
+]
+```
+
+Minecraft 1.21.11 and newer:
+
+```json
+[
+  {"item": "potion[minecraft:potion_contents={potion:\"minecraft:strong_healing\"}]"},
+  {"item": "crossbow[minecraft:enchantments={\"minecraft:quick_charge\":3,\"minecraft:multishot\":1}]"},
+  {"item": "enchanted_book[minecraft:stored_enchantments={\"minecraft:mending\":1}]"},
+  {"item": "leather_boots[minecraft:dyed_color=11546150]"},
+  {"item": "red_bed[minecraft:lore=[{text:\"Sleep tight!\",color:\"gray\"}]]"}
 ]
 ```
 

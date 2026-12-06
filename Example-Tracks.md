@@ -137,7 +137,7 @@ Minecraft 1.20.1:
 }
 ```
 
-Minecraft 1.21.1 and newer:
+Minecraft 1.21.1:
 
 ```json
 {
@@ -154,6 +154,27 @@ Minecraft 1.21.1 and newer:
     {"item": "iron_sword", "rarity": "uncommon"},
     {"item": "diamond", "count": 2, "rarity": "uncommon"},
     {"item": "enchanted_book[minecraft:stored_enchantments={levels:{\"minecraft:fortune\":2}}]", "rarity": "rare"}
+  ]
+}
+```
+
+Minecraft 1.21.11 and newer:
+
+```json
+{
+  "title": "Welcome Package",
+  "icon": "minecraft:barrel",
+  "type": "once",
+  "order": -1,
+  "online_minutes": 0,
+  "days": [
+    {"item": "wooden_pickaxe[minecraft:enchantments={\"minecraft:efficiency\":1}]", "name": "Starter Pickaxe"},
+    "bread*16",
+    "iron_ingot*8",
+    "red_bed",
+    {"item": "iron_sword", "rarity": "uncommon"},
+    {"item": "diamond", "count": 2, "rarity": "uncommon"},
+    {"item": "enchanted_book[minecraft:stored_enchantments={\"minecraft:fortune\":2}]", "rarity": "rare"}
   ]
 }
 ```
@@ -255,7 +276,7 @@ Minecraft 1.20.1:
 }
 ```
 
-Minecraft 1.21.1 and newer:
+Minecraft 1.21.1:
 
 ```json
 {
@@ -269,6 +290,24 @@ Minecraft 1.21.1 and newer:
     "ae2:certus_quartz_crystal*16",
     "create:brass_ingot*8",
     {"item": "twilightforest:fiery_sword[minecraft:enchantments={levels:{\"minecraft:fire_aspect\":2}}]", "rarity": "epic"}
+  ]
+}
+```
+
+Minecraft 1.21.11 and newer:
+
+```json
+{
+  "title": "Modpack Rewards",
+  "icon": "minecraft:chest",
+  "type": "monthly",
+  "fill": {"mode": "repeat"},
+  "days": [
+    "create:andesite_alloy*16",
+    "mekanism:ingot_osmium*8",
+    "ae2:certus_quartz_crystal*16",
+    "create:brass_ingot*8",
+    {"item": "twilightforest:fiery_sword[minecraft:enchantments={\"minecraft:fire_aspect\":2}]", "rarity": "epic"}
   ]
 }
 ```

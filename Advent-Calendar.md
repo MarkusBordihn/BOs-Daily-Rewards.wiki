@@ -20,7 +20,8 @@ dates and need no setup.
 - Day 2: a "Boxing Day Book" with Mending and 16 cookies.
 
 Doors with a `rare` or better reward show a small star, so players know that something special
-waits behind them. The reward itself stays hidden until the day.
+waits behind them. The reward itself stays hidden until the day. The doors are mixed,
+`"shuffle_doors": false` in a track keeps them in day order.
 
 ## How the days work
 
@@ -68,6 +69,7 @@ A Halloween week every year:
   "start": "10-25",
   "end": "10-31",
   "online_minutes": 10,
+  "shuffle_doors": false,
   "days": [
     "pumpkin_pie*4",
     "carved_pumpkin*2",
@@ -91,6 +93,11 @@ A one-time launch event for a new server:
   "days": ["bread*16", "iron_ingot*8", {"item": "diamond", "count": 3, "rarity": "rare"}]
 }
 ```
+
+Saved as `halloween.json` and `launch_week.json`, both tracks use the shipped banner and door
+theme of the same name, see [Banners and themes](Data-Packs-and-Modpacks#banners-and-themes).
+
+![Launch Week with the shipped banner and theme](images/launch_week_door_calendar.png)
 
 ## Testing before December
 

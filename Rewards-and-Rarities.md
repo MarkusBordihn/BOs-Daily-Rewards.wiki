@@ -14,7 +14,7 @@ Every entry in `days`, `months`, `milestones` and `fill` is a reward in one of t
 | Several commands | `{"commands": ["...", "..."], "icon": "gold_ingot", "name": "Mining Kit"}` |
 | Loot table | `{"loot_table": "minecraft:chests/simple_dungeon", "name": "Dungeon Loot"}` |
 | Experience | `{"xp": 50}` |
-| No reward on this day | `"skip_day"`, `"lock_day"` |
+| No reward on this day | `"skip_day"` |
 | Several rewards on one day | `["gold_ingot*4", {"xp": 30}]` |
 
 Without a namespace, `minecraft:` is used. The `name` is shown in the reward screen and is put on
@@ -66,7 +66,8 @@ Quotes inside the NBT or component text need a backslash, as in the examples.
 ### Commands
 
 Commands run as the player with permission level 4, so `@s` and `~ ~ ~` refer to the player.
-These placeholders are replaced: `%player%` (name), `%uuid%`, `%day%`. Give command rewards an
+These placeholders are replaced: `%player%` (name), `%uuid%`, `%day%`, `%track%` (track id),
+`%streak%` (days in a row) and `%total%` (all days of the track so far). Give command rewards an
 `icon` and a `name`, otherwise players don't know what they get.
 
 Rewards of items or loot tables that don't exist (e.g. a removed mod) are not lost, they stay
@@ -75,7 +76,7 @@ claimable and the player is asked to tell an admin.
 ## Rarities
 
 Every reward has a rarity: `common` (default), `uncommon`, `rare`, `epic` or `legendary`. It is
-shown as a colored gem on the day. In the advent calendar, doors with a `rare` or better reward get
+shown as a colored gem on the day. In the door calendar, doors with a `rare` or better reward get
 a small star, even while they are still closed.
 
 ## Random rewards
@@ -120,5 +121,5 @@ this track:
 `weights` and `unlock_days` are optional, the values above are the defaults. `common` and
 `uncommon` are unlocked from the start. The `monthly` track of the `modern` preset uses this mode.
 
-Days you set yourself (in the file or the editor) are never replaced by `fill`. Use `skip_day` or
-`lock_day` for a day that should stay empty.
+Days you set yourself (in the file or the editor) are never replaced by `fill`. Use `skip_day`
+for a day that should stay empty.

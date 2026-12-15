@@ -2,7 +2,7 @@
 
 ## Installation
 
-Put the Daily Rewards jar for your loader (Fabric or Forge) into the `mods` folder of the server.
+Put the Daily Rewards jar for your loader (Fabric, Forge or NeoForge) into the `mods` folder of the server.
 Fabric also needs the Fabric API.
 
 Players should install the mod as well. Without it they can still join and get their rewards, but

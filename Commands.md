@@ -30,7 +30,7 @@ With `allowPlayerCommand=false` these need level 2, see
 | `/dailyrewards preset <classic\|modern\|server> [overwrite]` | 3 | install a preset |
 | `/dailyrewards access <track> add\|remove <player>` | 3 | only listed players get the track |
 | `/dailyrewards access <track> list\|all` | 3 | show the list or open the track for all players |
-| `/dailyrewards reload` | 3 | reload `daily_rewards.cfg` and the tracks |
+| `/dailyrewards reload`, `config reload` | 3 | reload `daily_rewards.cfg` and the tracks |
 
 ## Players' rewards
 
@@ -57,6 +57,8 @@ With `allowPlayerCommand=false` these need level 2, see
 | `/dailyrewards debug online <player> <minutes>` | 3 | set today's online time |
 | `/dailyrewards debug played <player> <track> <days>` | 3 | set the played days that unlock rarities |
 | `/dailyrewards debug join <player>` | 3 | show the join message and screen again |
+| `/dailyrewards debug ready <player> <track> <day>` | 3 | put the player on this day, ready to claim. Not for tracks whose day follows the date (`missed_days: calendar`), use `debug time set` there |
+| `/dailyrewards debug toast <player> [track]` | 3 | show the toast and chat hint of the next reward, nothing is granted |
 
 See [Testing Your Setup](Testing-Your-Setup).
 

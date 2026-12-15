@@ -53,7 +53,9 @@ reported with the file, the option and the value, and the file is not used until
 | `title` | file name | name of the tab, can be a translation key |
 | `icon` | by type | item on the tab |
 | `screen` | by type | `calendar` (monthly), `streak` (streak), `banner` (weekly, once), `advent` (event, hides future rewards) or `classic` (the 5.x screens) |
-| `banner` | track id | header image from a resource pack, see [Data Packs and Modpacks](Data-Packs-and-Modpacks#banners-and-textures) |
+| `banner` | track id | header image from a resource pack, see [Data Packs and Modpacks](Data-Packs-and-Modpacks#banners) |
+| `theme` | track id | screen background from a resource pack, e.g. `christmas`, see [Data Packs and Modpacks](Data-Packs-and-Modpacks#themes) |
+| `shuffle_doors` | `true` | mix the doors of the `advent` screen like in a real advent calendar (the same order for everyone), `false` keeps them in day order |
 | `order` | `0` | position of the tab, lower first |
 | `days` | - | rewards of day 1, 2, 3, ... |
 | `months` | - | monthly tracks: rewards per month (`1`-`12` or `january`-`december`). A month can also be `{"rewards": [...], "players": [...]}` |
@@ -63,7 +65,8 @@ reported with the file, the option and the value, and the file is not used until
 | `cycle_length` | number of days | streak tracks: length of one round |
 | `milestones` | - | streak bonus, e.g. `{"30": ["enchanted_golden_apple"]}`, not for `once` tracks |
 | `start`, `end` | - | event tracks: `MM-dd` (every year) or `yyyy-MM-dd` (once) |
-| `hide_completed` | `true` | once tracks: hide the tab after the last reward was claimed |
+| `hide_completed` | `true` | once tracks: hide the tab from the day after the last reward was claimed |
+| `new_players_only` | `false` | only players who joined the world for the first time with Daily Rewards 6.1 or later, e.g. for a starter kit. Players who were on the world before never get it |
 | `preview` | `true` | `false` hides future rewards behind a gift, they are not even sent to the players' game |
 | `shuffle` | `false` | shuffle the rewards of a month, week or event (stable per world) |
 | `players` | all | only these player names or UUIDs, in game with `/dailyrewards access` |

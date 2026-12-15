@@ -49,9 +49,9 @@ Every track has a screen style. Players can switch the style if the server allow
 | --- | --- |
 | ![Calendar](images/calendar_screen.png) | ![Streak](images/streak_screen.png) |
 
-| Advent calendar | Banner |
+| Door calendar | Banner |
 | --- | --- |
-| ![Advent calendar](images/advent_screen.png) | ![Banner](images/banner_screen.png) |
+| ![Door calendar](images/door_calendar.png) | ![Banner](images/banner_screen.png) |
 
 | Classic (5.x look) | Track editor |
 | --- | --- |

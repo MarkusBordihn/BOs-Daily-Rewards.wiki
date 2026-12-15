@@ -86,12 +86,13 @@ the claim command. Set `showUnclaimedRewardsOnPlayerJoin=false` to hide it as we
 
 ## client.cfg
 
-Each player's own settings for the inventory button:
+Each player's own settings, read when the game starts:
 
 | Option | Default | Effect |
 | --- | --- | --- |
 | `inventoryButton` | `true` | show the gift button in the inventory |
 | `inventoryButtonOffsetX` | `0` | move the button to the right (negative: left) |
 | `inventoryButtonOffsetY` | `0` | move the button down (negative: up) |
+| `style.<track>` | - | screen style the player picked for a track, e.g. `style.monthly=streak`. Written by the style button, ignored when the server forces a style |
 
 The key "Open Daily Rewards" is in the controls menu and is not bound by default.

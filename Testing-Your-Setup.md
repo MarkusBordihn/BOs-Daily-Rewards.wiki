@@ -14,12 +14,16 @@ data.
 /dailyrewards debug online @s 30             skip the online time of today
 /dailyrewards debug played @s monthly 180    played days, unlocks the epic and legendary pool
 /dailyrewards debug join @s                  join message and screen as on a new login
+/dailyrewards debug ready @s login_streak 7  day 7 of a track, ready to claim
+/dailyrewards debug toast @s                 toast and chat hint of the next reward, no reward
 /dailyrewards reward set @s login_streak 6   progress and streak of a track
 /dailyrewards preview monthly december       all rewards of a month
 /dailyrewards test streak monthly            show a track in another screen style
 ```
 
-The time shift applies to all players and ends when the server stops.
+The time shift applies to all players and ends when the server stops. Turning the time back
+(`reset`, `set` or a negative `add`) moves rewards received on a later reward day to the new reward
+day, otherwise those tracks would stay locked until that date. The progress and the streak stay.
 
 ## Walkthroughs
 
